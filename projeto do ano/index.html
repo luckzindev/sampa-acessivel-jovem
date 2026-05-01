@@ -1,0 +1,654 @@
+﻿<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>SampaAcessível Jovem</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Space+Mono:wght@400;700&family=Syne:wght@400;500;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+<!-- MOBILE NAV -->
+<nav class="mobile-nav" id="mobileNav" role="navigation" aria-label="Menu mobile">
+  <button class="mobile-nav-close" onclick="closeMobileNav()" aria-label="Fechar menu">✕</button>
+  <a href="#busca" onclick="closeMobileNav()">Busca IA</a>
+  <a href="#locais" onclick="closeMobileNav()">Locais</a>
+  <a href="#acessibilidade" onclick="closeMobileNav()">Acessibilidade</a>
+  <a href="#sobre" onclick="closeMobileNav()">Sobre</a>
+</nav>
+
+<!-- HEADER -->
+<header class="header" role="banner">
+  <div class="header-inner">
+    <a href="#" class="logo" aria-label="SampaAcessível Jovem - Início">
+      <div class="logo-badge" aria-hidden="true">S</div>
+      <div>
+        <div class="logo-text">SampaAcessível</div>
+        <div class="logo-sub">Jovem · São Paulo</div>
+      </div>
+    </a>
+    <ul class="nav-links" role="list">
+      <li><a href="#busca">Busca IA</a></li>
+      <li><a href="#locais">Locais</a></li>
+      <li><a href="#acessibilidade">Acessibilidade</a></li>
+      <li><a href="#sobre">Sobre</a></li>
+    </ul>
+    <a href="#busca" class="nav-cta" role="button">Explorar →</a>
+    <button class="hamburger" onclick="openMobileNav()" aria-label="Abrir menu" aria-expanded="false" id="hamburgerBtn">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</header>
+
+<!-- HERO -->
+<section class="hero" aria-labelledby="hero-heading">
+  <div class="hero-bg" aria-hidden="true"></div>
+  <div class="hero-grid-lines" aria-hidden="true"></div>
+  <div class="hero-inner">
+    <div>
+      <div class="hero-tag animate-up"><div class="hero-tag-dot" aria-hidden="true"></div>Inclusão + Lazer em SP</div>
+      <h1 class="hero-h1 animate-up delay-1" id="hero-heading">
+        SP acessível<br>para <em>todos</em><br>os jovens.
+      </h1>
+      <p class="hero-desc animate-up delay-2">
+        Descubra parques, museus, shows e espaços culturais em São Paulo com filtros de acessibilidade reais. Nossa IA te ajuda a encontrar o lugar perfeito para você.
+      </p>
+      <div class="hero-actions animate-up delay-3">
+        <a href="#busca" class="btn-primary">✨ Perguntar à IA</a>
+        <a href="#locais" class="btn-secondary">Ver locais →</a>
+      </div>
+      <div class="hero-stats animate-up delay-4">
+        <div>
+          <div class="stat-val">200+</div>
+          <div class="stat-label">Locais mapeados</div>
+        </div>
+        <div>
+          <div class="stat-val">5</div>
+          <div class="stat-label">Tipos de acessibilidade</div>
+        </div>
+        <div>
+          <div class="stat-val">100%</div>
+          <div class="stat-label">Gratuito</div>
+        </div>
+      </div>
+    </div>
+    <!-- Hero phone -->
+    <div class="hero-phone-wrap" aria-hidden="true">
+      <div class="phone-glow"></div>
+      <div class="hero-phone">
+        <div class="phone-notch"></div>
+        <div class="phone-screen">
+          <div class="phone-screen-header">
+            <div class="ps-logo">
+              <div class="ps-logo-icon">S</div>
+              <div class="ps-logo-text">SampaAcessível</div>
+            </div>
+            <div class="ps-avatar">YS</div>
+          </div>
+          <div class="phone-ai-bar">
+            <div class="phone-ai-label">🤖 IA ativa</div>
+            <div class="phone-ai-input">Onde ir hoje com cadeirante?</div>
+            <div class="phone-chips">
+              <div class="phone-chip">Parques</div>
+              <div class="phone-chip">Libras</div>
+              <div class="phone-chip">Grátis</div>
+            </div>
+          </div>
+          <div class="phone-filter-row">
+            <div class="phone-fc on">♿ Rampa</div>
+            <div class="phone-fc on">🚻 Banheiro</div>
+            <div class="phone-fc off">🤟 Libras</div>
+          </div>
+          <div class="phone-card">
+            <div style="height:70px;background:linear-gradient(135deg,#1B2E1A,#2D4A2A);display:flex;align-items:center;justify-content:center;font-size:30px;">🌳</div>
+            <div class="phone-card-body">
+              <div class="phone-card-cat">Parque</div>
+              <div class="phone-card-name">Parque Ibirapuera</div>
+              <div class="phone-card-badges">
+                <div class="phone-badge">♿ Rampa</div>
+                <div class="phone-badge">🚻 Banheiro</div>
+                <div class="phone-badge">⭐ 4.8</div>
+              </div>
+            </div>
+          </div>
+          <div class="phone-card">
+            <div style="height:70px;background:linear-gradient(135deg,#1a1a2e,#2d1b69);display:flex;align-items:center;justify-content:center;font-size:30px;">🏛️</div>
+            <div class="phone-card-body">
+              <div class="phone-card-cat">Museu</div>
+              <div class="phone-card-name">MASP</div>
+              <div class="phone-card-badges">
+                <div class="phone-badge">♿ Rampa</div>
+                <div class="phone-badge">🎧 Áudio</div>
+                <div class="phone-badge">⭐ 4.7</div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- AI SEARCH -->
+<section class="section ai-section" id="busca" aria-labelledby="ai-heading">
+  <div class="ai-inner section-inner">
+    <div class="section-tag">Assistente IA</div>
+    <h2 class="section-title" id="ai-heading">Pergunte onde ir hoje</h2>
+    <p class="section-desc" style="margin-bottom:32px;">Nossa IA conhece todos os locais acessíveis de SP e encontra o lugar ideal para você em segundos.</p>
+    <div class="ai-box">
+      <div class="ai-header">
+        <div class="ai-icon" aria-hidden="true">🤖</div>
+        <div>
+          <div class="ai-title">Sampa IA</div>
+          <div class="ai-subtitle">Assistente de lazer inclusivo</div>
+        </div>
+        <div class="ai-pulse-dot" aria-label="IA online"></div>
+      </div>
+      <div class="ai-input-wrap">
+        <input
+          class="ai-input"
+          id="aiInput"
+          type="text"
+          placeholder="Ex: Onde ir com cadeirante hoje? / Museus com Libras?"
+          aria-label="Perguntar à IA sobre locais acessíveis"
+        />
+        <button class="ai-send" onclick="handleAISearch()" aria-label="Enviar pergunta">Perguntar →</button>
+      </div>
+      <div class="ai-suggestions" role="list" aria-label="Sugestões de perguntas">
+        <button class="ai-sug" role="listitem" onclick="fillAI('Parques acessíveis para cadeirantes')">🌳 Parques para cadeirantes</button>
+        <button class="ai-sug" role="listitem" onclick="fillAI('Museus com audiodescrição em SP')">🎧 Museus com audiodescrição</button>
+        <button class="ai-sug" role="listitem" onclick="fillAI('Shows e eventos com intérprete de Libras')">🤟 Shows com Libras</button>
+        <button class="ai-sug" role="listitem" onclick="fillAI('Espaços neurodiverso friendly')">🧠 Neurodiverso friendly</button>
+        <button class="ai-sug" role="listitem" onclick="fillAI('Locais gratuitos e acessíveis')">🎫 Entradas gratuitas</button>
+      </div>
+      <div class="ai-result" id="aiResult" role="region" aria-live="polite" aria-label="Resultado da busca IA">
+        <div class="ai-result-header">
+          <span class="ai-result-icon">✨</span>
+          <strong style="font-size:14px;">Resposta da Sampa IA</strong>
+        </div>
+        <div class="ai-result-text" id="aiResultText"></div>
+        <div class="ai-result-cards" id="aiResultCards"></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- LOCAIS -->
+<section class="section" id="locais" aria-labelledby="locais-heading">
+  <div class="section-inner">
+    <div class="section-tag">Locais</div>
+    <h2 class="section-title" id="locais-heading">Lugares acessíveis em SP</h2>
+    <p class="section-desc" style="margin-bottom:32px;">Filtre por tipo de acessibilidade e encontre o local ideal para você.</p>
+
+    <!-- Filters -->
+    <div class="filters-bar" role="group" aria-label="Filtros de acessibilidade">
+      <span class="filter-label-text" aria-hidden="true">Filtrar:</span>
+      <button class="filter-chip on" data-filter="rampa" onclick="toggleFilter(this)" aria-pressed="true">
+        <span class="fc-ico" aria-hidden="true">♿</span> Rampa de Acesso
+      </button>
+      <button class="filter-chip off" data-filter="banheiro" onclick="toggleFilter(this)" aria-pressed="false">
+        <span class="fc-ico" aria-hidden="true">🚻</span> Banheiros Adaptados
+      </button>
+      <button class="filter-chip off" data-filter="audio" onclick="toggleFilter(this)" aria-pressed="false">
+        <span class="fc-ico" aria-hidden="true">🎧</span> Audiodescrição
+      </button>
+      <button class="filter-chip off" data-filter="libras" onclick="toggleFilter(this)" aria-pressed="false">
+        <span class="fc-ico" aria-hidden="true">🤟</span> Libras
+      </button>
+      <button class="filter-chip off" data-filter="neuro" onclick="toggleFilter(this)" aria-pressed="false">
+        <span class="fc-ico" aria-hidden="true">🧠</span> Neurodiverso
+      </button>
+    </div>
+
+    <!-- Map -->
+    <div class="map-section-wrap" role="region" aria-label="Mapa de locais acessíveis">
+      <div class="map-top-bar">
+        <div class="map-bar-title">🗺️ Mapa de locais próximos</div>
+        <div class="map-bar-count" id="mapCount">5 locais encontrados</div>
+      </div>
+      <div class="map-embed">
+        <svg class="map-svg-main" viewBox="0 0 1000 380" xmlns="http://www.w3.org/2000/svg" aria-label="Mapa vetorial de São Paulo com locais acessíveis">
+          <title>Mapa de São Paulo com locais acessíveis</title>
+          <!-- Background -->
+          <rect width="1000" height="380" fill="#1C2535"/>
+          <!-- Major roads -->
+          <line x1="0" y1="190" x2="1000" y2="190" stroke="#263347" stroke-width="18"/>
+          <line x1="500" y1="0" x2="500" y2="380" stroke="#263347" stroke-width="12"/>
+          <line x1="0" y1="120" x2="1000" y2="140" stroke="#263347" stroke-width="10"/>
+          <line x1="0" y1="270" x2="1000" y2="255" stroke="#263347" stroke-width="10"/>
+          <line x1="200" y1="0" x2="180" y2="380" stroke="#263347" stroke-width="8"/>
+          <line x1="750" y1="0" x2="780" y2="380" stroke="#263347" stroke-width="8"/>
+          <line x1="0" y1="60" x2="1000" y2="80" stroke="#263347" stroke-width="6"/>
+          <line x1="350" y1="0" x2="340" y2="380" stroke="#263347" stroke-width="6"/>
+          <line x1="650" y1="0" x2="660" y2="380" stroke="#263347" stroke-width="6"/>
+          <!-- Road labels -->
+          <text x="80" y="186" font-size="10" fill="#4A5568" font-family="monospace">Av. Paulista</text>
+          <text x="520" y="115" font-size="9" fill="#4A5568" font-family="monospace">Av. Brasil</text>
+          <text x="520" y="265" font-size="9" fill="#4A5568" font-family="monospace">Av. 23 de Maio</text>
+          <!-- City blocks -->
+          <rect x="20" y="20" width="150" height="85" rx="4" fill="#1E2B3C"/>
+          <rect x="220" y="20" width="110" height="85" rx="4" fill="#1E2B3C"/>
+          <rect x="370" y="20" width="120" height="85" rx="4" fill="#1E2B3C"/>
+          <rect x="540" y="20" width="100" height="85" rx="4" fill="#1E2B3C"/>
+          <rect x="690" y="20" width="150" height="85" rx="4" fill="#1E2B3C"/>
+          <rect x="880" y="20" width="100" height="85" rx="4" fill="#1E2B3C"/>
+          <rect x="20" y="210" width="150" height="90" rx="4" fill="#1E2B3C"/>
+          <rect x="220" y="210" width="110" height="90" rx="4" fill="#1E2B3C"/>
+          <rect x="370" y="210" width="120" height="90" rx="4" fill="#1E2B3C"/>
+          <rect x="540" y="210" width="100" height="90" rx="4" fill="#1E2B3C"/>
+          <rect x="690" y="210" width="150" height="90" rx="4" fill="#1E2B3C"/>
+          <rect x="880" y="210" width="100" height="90" rx="4" fill="#1E2B3C"/>
+          <!-- Green parks blocks -->
+          <rect x="20" y="310" width="150" height="60" rx="4" fill="#1B2E1A"/>
+          <rect x="690" y="310" width="100" height="60" rx="4" fill="#1B2E1A"/>
+          <rect x="860" y="310" width="120" height="60" rx="4" fill="#1B2E1A"/>
+          <!-- Water -->
+          <ellipse cx="100" cy="330" rx="40" ry="18" fill="#1A2840" opacity="0.8"/>
+          <!-- PINS -->
+          <!-- Ibirapuera -->
+          <g transform="translate(300,280)" style="cursor:pointer" onclick="openModalById('ibirapuera')">
+            <circle r="22" fill="rgba(212,240,0,0.2)"/>
+            <circle r="14" fill="#D4F000"/>
+            <text x="0" y="5" text-anchor="middle" font-size="11" fill="#000" font-weight="700" font-family="monospace">IB</text>
+            <text x="0" y="40" text-anchor="middle" font-size="9" fill="#D4F000" font-family="monospace">Ibirapuera</text>
+          </g>
+          <!-- MASP -->
+          <g transform="translate(500,135)" style="cursor:pointer" onclick="openModalById('masp')">
+            <circle r="18" fill="rgba(123,47,255,0.3)"/>
+            <circle r="11" fill="#7B2FFF"/>
+            <text x="0" y="4" text-anchor="middle" font-size="10" fill="#fff" font-weight="700" font-family="monospace">M</text>
+            <text x="0" y="34" text-anchor="middle" font-size="9" fill="#B97FFF" font-family="monospace">MASP</text>
+          </g>
+          <!-- SESC -->
+          <g transform="translate(530,190)" style="cursor:pointer" onclick="openModalById('sesc')">
+            <circle r="18" fill="rgba(123,47,255,0.3)"/>
+            <circle r="11" fill="#7B2FFF"/>
+            <text x="0" y="4" text-anchor="middle" font-size="10" fill="#fff" font-weight="700" font-family="monospace">S</text>
+            <text x="0" y="34" text-anchor="middle" font-size="9" fill="#B97FFF" font-family="monospace">SESC</text>
+          </g>
+          <!-- Pinacoteca -->
+          <g transform="translate(650,130)" style="cursor:pointer" onclick="openModalById('pinacoteca')">
+            <circle r="18" fill="rgba(123,47,255,0.3)"/>
+            <circle r="11" fill="#7B2FFF"/>
+            <text x="0" y="4" text-anchor="middle" font-size="10" fill="#fff" font-weight="700" font-family="monospace">P</text>
+            <text x="0" y="34" text-anchor="middle" font-size="9" fill="#B97FFF" font-family="monospace">Pinacoteca</text>
+          </g>
+          <!-- Villa-Lobos -->
+          <g transform="translate(140,280)" style="cursor:pointer" onclick="openModalById('villalobos')">
+            <circle r="18" fill="rgba(123,47,255,0.3)"/>
+            <circle r="11" fill="#7B2FFF"/>
+            <text x="0" y="4" text-anchor="middle" font-size="10" fill="#fff" font-weight="700" font-family="monospace">V</text>
+            <text x="0" y="34" text-anchor="middle" font-size="9" fill="#B97FFF" font-family="monospace">Villa-Lobos</text>
+          </g>
+          <!-- User location -->
+          <circle cx="500" cy="190" r="8" fill="#60A5FA" stroke="#fff" stroke-width="2.5"/>
+          <circle cx="500" cy="190" r="24" fill="none" stroke="rgba(96,165,250,0.25)" stroke-width="2"/>
+          <circle cx="500" cy="190" r="40" fill="none" stroke="rgba(96,165,250,0.12)" stroke-width="1"/>
+          <text x="512" y="178" font-size="9" fill="#60A5FA" font-family="monospace">Você</text>
+        </svg>
+      </div>
+      <div class="map-legend-bar" role="list" aria-label="Legenda do mapa">
+        <div class="ml-item" role="listitem"><div class="ml-dot" style="background:#60A5FA"></div>Sua localização</div>
+        <div class="ml-item" role="listitem"><div class="ml-dot" style="background:#D4F000"></div>Destaque</div>
+        <div class="ml-item" role="listitem"><div class="ml-dot" style="background:#7B2FFF"></div>Local acessível</div>
+        <div class="ml-item" role="listitem"><div class="ml-dot" style="background:#1B2E1A"></div>Área verde</div>
+        <div style="margin-left:auto;font-size:11px;color:var(--gray-400);">Clique nos pins para ver detalhes</div>
+      </div>
+    </div>
+
+    <!-- Place Cards -->
+    <div class="cards-grid" id="cardsGrid" role="list" aria-label="Lista de locais acessíveis">
+
+      <!-- Card: Ibirapuera -->
+      <article class="place-card" id="card-ibirapuera" role="listitem"
+        data-tags="rampa banheiro audio neuro"
+        data-place="ibirapuera"
+        onclick="openModalById('ibirapuera')"
+        tabindex="0"
+        onkeypress="if(event.key==='Enter')openModalById('ibirapuera')"
+        aria-label="Parque Ibirapuera - clique para ver detalhes">
+        <div class="card-img-wrap">
+          <img
+            src="https://upload.wikimedia.org/wikipedia/commons/thumb/6/6d/Parque_Ibirapuera_-_S%C3%A3o_Paulo%2C_Brazil.jpg/800px-Parque_Ibirapuera_-_S%C3%A3o_Paulo%2C_Brazil.jpg"
+            alt="Parque Ibirapuera com lago e vegetação"
+            loading="lazy"
+            onerror="this.parentElement.innerHTML='<div style=\'height:180px;background:linear-gradient(135deg,#1B2E1A,#2D4A2A);display:flex;align-items:center;justify-content:center;font-size:60px\'>🌳</div>'"
+          />
+          <div class="card-cat-badge">Parque</div>
+          <div class="card-rating-badge">⭐ 4.8</div>
+        </div>
+        <div class="card-body">
+          <h3 class="card-name">Parque Ibirapuera</h3>
+          <p class="card-desc">O Central Park paulistano. Museus, trilhas, ciclovia e espelhos d'água com acessibilidade completa para todos os visitantes.</p>
+          <div class="card-acc-badges">
+            <span class="acc-badge"><span class="ico">♿</span>Rampa</span>
+            <span class="acc-badge"><span class="ico">🚻</span>Banheiro</span>
+            <span class="acc-badge"><span class="ico">🎧</span>Audiodesc.</span>
+            <span class="acc-badge"><span class="ico">🧠</span>Neuro</span>
+          </div>
+          <div class="card-info">
+            <span class="card-open">● Aberto agora</span>
+            <span class="card-hours">05h–23h · Todos os dias</span>
+          </div>
+          <div class="card-footer">
+            <address class="card-addr" style="font-style:normal;">Av. Pedro Álvares Cabral, s/n · Vila Mariana</address>
+            <a href="https://maps.google.com/?q=Parque+Ibirapuera+Sao+Paulo" target="_blank" rel="noopener" class="card-maps-btn" onclick="event.stopPropagation()" aria-label="Abrir Parque Ibirapuera no Google Maps">Maps ↗</a>
+          </div>
+        </div>
+      </article>
+
+      <!-- Card: MASP -->
+      <article class="place-card" id="card-masp" role="listitem"
+        data-tags="rampa banheiro audio libras"
+        data-place="masp"
+        onclick="openModalById('masp')"
+        tabindex="0"
+        onkeypress="if(event.key==='Enter')openModalById('masp')"
+        aria-label="MASP - clique para ver detalhes">
+        <div class="card-img-wrap">
+          <img
+            src="https://upload.wikimedia.org/wikipedia/commons/thumb/5/5b/S%C3%A3o_Paulo_-_MASP.jpg/800px-S%C3%A3o_Paulo_-_MASP.jpg"
+            alt="Fachada do MASP na Avenida Paulista"
+            loading="lazy"
+            onerror="this.parentElement.innerHTML='<div style=\'height:180px;background:linear-gradient(135deg,#1a1a2e,#2d1b69);display:flex;align-items:center;justify-content:center;font-size:60px\'>🏛️</div>'"
+          />
+          <div class="card-cat-badge">Museu</div>
+          <div class="card-rating-badge">⭐ 4.7</div>
+        </div>
+        <div class="card-body">
+          <h3 class="card-name">MASP</h3>
+          <p class="card-desc">Ícone brutalista da Paulista com acervo internacional, rampa de acesso e programação com intérprete de Libras às terças.</p>
+          <div class="card-acc-badges">
+            <span class="acc-badge"><span class="ico">♿</span>Rampa</span>
+            <span class="acc-badge"><span class="ico">🚻</span>Banheiro</span>
+            <span class="acc-badge"><span class="ico">🤟</span>Libras</span>
+            <span class="acc-badge"><span class="ico">🎧</span>Audiodesc.</span>
+          </div>
+          <div class="card-info">
+            <span class="card-open">● Aberto agora</span>
+            <span class="card-hours">10h–21h (Ter grátis)</span>
+          </div>
+          <div class="card-footer">
+            <address class="card-addr" style="font-style:normal;">Av. Paulista, 1578 · Bela Vista</address>
+            <a href="https://maps.google.com/?q=MASP+Av+Paulista+Sao+Paulo" target="_blank" rel="noopener" class="card-maps-btn" onclick="event.stopPropagation()" aria-label="Abrir MASP no Google Maps">Maps ↗</a>
+          </div>
+        </div>
+      </article>
+
+      <!-- Card: SESC Paulista -->
+      <article class="place-card" id="card-sesc" role="listitem"
+        data-tags="rampa banheiro audio libras neuro"
+        data-place="sesc"
+        onclick="openModalById('sesc')"
+        tabindex="0"
+        onkeypress="if(event.key==='Enter')openModalById('sesc')"
+        aria-label="SESC Avenida Paulista - clique para ver detalhes">
+        <div class="card-img-wrap">
+          <img
+            src="https://upload.wikimedia.org/wikipedia/commons/thumb/0/0c/SESC_Paulista_-_Terraco.jpg/800px-SESC_Paulista_-_Terraco.jpg"
+            alt="Terraço do SESC Paulista com vista para a cidade"
+            loading="lazy"
+            onerror="this.parentElement.innerHTML='<div style=\'height:180px;background:linear-gradient(135deg,#1a2035,#2a3055);display:flex;align-items:center;justify-content:center;font-size:60px\'>🎭</div>'"
+          />
+          <div class="card-cat-badge">Cultural</div>
+          <div class="card-rating-badge">⭐ 4.8</div>
+        </div>
+        <div class="card-body">
+          <h3 class="card-name">SESC Avenida Paulista</h3>
+          <p class="card-desc">Vista panorâmica incrível do terraço, shows, teatro, cinema e exposições com recursos completos de acessibilidade. Ambiente inclusivo e acolhedor.</p>
+          <div class="card-acc-badges">
+            <span class="acc-badge"><span class="ico">♿</span>Rampa</span>
+            <span class="acc-badge"><span class="ico">🚻</span>Banheiro</span>
+            <span class="acc-badge"><span class="ico">🤟</span>Libras</span>
+            <span class="acc-badge"><span class="ico">🎧</span>Audiodesc.</span>
+            <span class="acc-badge"><span class="ico">🧠</span>Neuro</span>
+          </div>
+          <div class="card-info">
+            <span class="card-open">● Aberto agora</span>
+            <span class="card-hours">10h–21h30 · Ter a Dom</span>
+          </div>
+          <div class="card-footer">
+            <address class="card-addr" style="font-style:normal;">Av. Paulista, 119 · Bela Vista</address>
+            <a href="https://maps.google.com/?q=SESC+Avenida+Paulista+Sao+Paulo" target="_blank" rel="noopener" class="card-maps-btn" onclick="event.stopPropagation()" aria-label="Abrir SESC Paulista no Google Maps">Maps ↗</a>
+          </div>
+        </div>
+      </article>
+
+      <!-- Card: Pinacoteca -->
+      <article class="place-card" id="card-pinacoteca" role="listitem"
+        data-tags="rampa banheiro audio libras"
+        data-place="pinacoteca"
+        onclick="openModalById('pinacoteca')"
+        tabindex="0"
+        onkeypress="if(event.key==='Enter')openModalById('pinacoteca')"
+        aria-label="Pinacoteca de São Paulo - clique para ver detalhes">
+        <div class="card-img-wrap">
+          <img
+            src="https://upload.wikimedia.org/wikipedia/commons/thumb/4/4f/Pinacoteca_do_Estado_de_Sao_Paulo_%28front%29.jpg/800px-Pinacoteca_do_Estado_de_Sao_Paulo_%28front%29.jpg"
+            alt="Fachada da Pinacoteca do Estado de São Paulo"
+            loading="lazy"
+            onerror="this.parentElement.innerHTML='<div style=\'height:180px;background:linear-gradient(135deg,#2a1a10,#4a2a18);display:flex;align-items:center;justify-content:center;font-size:60px\'>🎨</div>'"
+          />
+          <div class="card-cat-badge">Museu</div>
+          <div class="card-rating-badge">⭐ 4.8</div>
+        </div>
+        <div class="card-body">
+          <h3 class="card-name">Pinacoteca de SP</h3>
+          <p class="card-desc">O museu de arte mais antigo de SP, com jardins deslumbrantes, arte brasileira e estrutura de acessibilidade exemplar para todos os públicos.</p>
+          <div class="card-acc-badges">
+            <span class="acc-badge"><span class="ico">♿</span>Rampa</span>
+            <span class="acc-badge"><span class="ico">🚻</span>Banheiro</span>
+            <span class="acc-badge"><span class="ico">🤟</span>Libras</span>
+            <span class="acc-badge"><span class="ico">🎧</span>Audiodesc.</span>
+          </div>
+          <div class="card-info">
+            <span class="card-open">● Aberto agora</span>
+            <span class="card-hours">10h–18h · Sáb grátis</span>
+          </div>
+          <div class="card-footer">
+            <address class="card-addr" style="font-style:normal;">Praça da Luz, 2 · Luz</address>
+            <a href="https://maps.google.com/?q=Pinacoteca+Sao+Paulo" target="_blank" rel="noopener" class="card-maps-btn" onclick="event.stopPropagation()" aria-label="Abrir Pinacoteca no Google Maps">Maps ↗</a>
+          </div>
+        </div>
+      </article>
+
+      <!-- Card: Villa-Lobos -->
+      <article class="place-card" id="card-villalobos" role="listitem"
+        data-tags="rampa banheiro neuro"
+        data-place="villalobos"
+        onclick="openModalById('villalobos')"
+        tabindex="0"
+        onkeypress="if(event.key==='Enter')openModalById('villalobos')"
+        aria-label="Parque Villa-Lobos - clique para ver detalhes">
+        <div class="card-img-wrap">
+          <img
+            src="https://upload.wikimedia.org/wikipedia/commons/thumb/6/6c/Parque_villa_lobos.jpg/800px-Parque_villa_lobos.jpg"
+            alt="Parque Villa-Lobos com área verde e atividades ao ar livre"
+            loading="lazy"
+            onerror="this.parentElement.innerHTML='<div style=\'height:180px;background:linear-gradient(135deg,#162512,#243d1a);display:flex;align-items:center;justify-content:center;font-size:60px\'>🌲</div>'"
+          />
+          <div class="card-cat-badge">Parque</div>
+          <div class="card-rating-badge">⭐ 4.6</div>
+        </div>
+        <div class="card-body">
+          <h3 class="card-name">Parque Villa-Lobos</h3>
+          <p class="card-desc">Parque enorme no Alto de Pinheiros com academia, quadras, biblioteca e a maior roda-gigante da América Latina. Ambiente tranquilo e acessível.</p>
+          <div class="card-acc-badges">
+            <span class="acc-badge"><span class="ico">♿</span>Rampa</span>
+            <span class="acc-badge"><span class="ico">🚻</span>Banheiro</span>
+            <span class="acc-badge"><span class="ico">🧠</span>Neuro</span>
+          </div>
+          <div class="card-info">
+            <span class="card-open">● Aberto agora</span>
+            <span class="card-hours">05h30–19h · Todos os dias</span>
+          </div>
+          <div class="card-footer">
+            <address class="card-addr" style="font-style:normal;">Av. Prof. Fonseca Rodrigues, 2001 · Alto de Pinheiros</address>
+            <a href="https://maps.google.com/?q=Parque+Villa+Lobos+Sao+Paulo" target="_blank" rel="noopener" class="card-maps-btn" onclick="event.stopPropagation()" aria-label="Abrir Parque Villa-Lobos no Google Maps">Maps ↗</a>
+          </div>
+        </div>
+      </article>
+
+    </div><!-- /cards-grid -->
+  </div>
+</section>
+
+<!-- ACCESSIBILITY FEATURES SECTION -->
+<section class="section" id="acessibilidade" style="background:var(--gray-900);" aria-labelledby="acc-heading">
+  <div class="section-inner">
+    <div class="section-tag">Recursos</div>
+    <h2 class="section-title" id="acc-heading">Tipos de acessibilidade</h2>
+    <p class="section-desc">Mapeamos 5 tipos de recursos de acessibilidade em cada local para que você saiba exatamente o que encontrar.</p>
+    <div class="features-grid">
+      <div class="feature-card">
+        <div class="feature-icon" aria-hidden="true">♿</div>
+        <div class="feature-name">Rampa de Acesso</div>
+        <div class="feature-desc">Rampas, elevadores e pisos táteis para cadeirantes e pessoas com mobilidade reduzida.</div>
+      </div>
+      <div class="feature-card">
+        <div class="feature-icon" aria-hidden="true">🚻</div>
+        <div class="feature-name">Banheiros Adaptados</div>
+        <div class="feature-desc">Banheiros com barras de apoio, espaço para cadeira de rodas e trocador acessível.</div>
+      </div>
+      <div class="feature-card">
+        <div class="feature-icon" aria-hidden="true">🎧</div>
+        <div class="feature-name">Audiodescrição</div>
+        <div class="feature-desc">Recursos de audiodescrição para pessoas com deficiência visual em exposições e eventos.</div>
+      </div>
+      <div class="feature-card">
+        <div class="feature-icon" aria-hidden="true">🤟</div>
+        <div class="feature-name">Intérprete de Libras</div>
+        <div class="feature-desc">Intérpretes de Língua Brasileira de Sinais disponíveis em eventos e visitas guiadas.</div>
+      </div>
+      <div class="feature-card">
+        <div class="feature-icon" aria-hidden="true">🧠</div>
+        <div class="feature-name">Neurodiverso Friendly</div>
+        <div class="feature-desc">Espaços adaptados para autismo, TDAH e outras neurodivergências com ambientes calmos.</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ABOUT -->
+<section class="section" id="sobre" aria-labelledby="sobre-heading">
+  <div class="section-inner" style="display:grid;grid-template-columns:1fr 1fr;gap:48px;align-items:center;">
+    <div>
+      <div class="section-tag">Sobre</div>
+      <h2 class="section-title" id="sobre-heading">Feito por e para jovens de SP</h2>
+      <p style="font-size:16px;color:var(--gray-200);line-height:1.8;margin-bottom:20px;">
+        O SampaAcessível Jovem nasceu da necessidade de centralizar informações de acessibilidade real em São Paulo — não apenas no papel, mas na prática do dia a dia.
+      </p>
+      <p style="font-size:16px;color:var(--gray-200);line-height:1.8;margin-bottom:32px;">
+        Nossa IA é treinada com dados reais de usuários com diferentes necessidades, garantindo que as informações sejam confiáveis e atualizadas.
+      </p>
+      <a href="#busca" class="btn-primary">Começar a explorar →</a>
+    </div>
+    <div style="display:grid;grid-template-columns:1fr 1fr;gap:12px;">
+      <div style="background:var(--gray-800);border:1px solid var(--border);border-radius:var(--radius-lg);padding:24px;">
+        <div style="font-size:36px;font-weight:800;color:var(--yellow);font-family:var(--font-mono);">200+</div>
+        <div style="font-size:13px;color:var(--gray-400);margin-top:4px;">Locais mapeados em SP</div>
+      </div>
+      <div style="background:var(--gray-800);border:1px solid var(--border);border-radius:var(--radius-lg);padding:24px;">
+        <div style="font-size:36px;font-weight:800;color:var(--yellow);font-family:var(--font-mono);">5</div>
+        <div style="font-size:13px;color:var(--gray-400);margin-top:4px;">Tipos de acessibilidade</div>
+      </div>
+      <div style="background:rgba(212,240,0,0.06);border:1px solid rgba(212,240,0,0.2);border-radius:var(--radius-lg);padding:24px;">
+        <div style="font-size:36px;font-weight:800;color:var(--yellow);font-family:var(--font-mono);">IA</div>
+        <div style="font-size:13px;color:var(--gray-400);margin-top:4px;">Assistente inteligente 24h</div>
+      </div>
+      <div style="background:var(--gray-800);border:1px solid var(--border);border-radius:var(--radius-lg);padding:24px;">
+        <div style="font-size:36px;font-weight:800;color:var(--yellow);font-family:var(--font-mono);">100%</div>
+        <div style="font-size:13px;color:var(--gray-400);margin-top:4px;">Gratuito para todos</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer class="footer" role="contentinfo" id="footer">
+  <div class="footer-inner">
+    <div>
+      <div class="logo">
+        <div class="logo-badge" aria-hidden="true">S</div>
+        <div>
+          <div class="logo-text">SampaAcessível Jovem</div>
+          <div class="logo-sub">São Paulo · Brasil</div>
+        </div>
+      </div>
+      <p class="footer-brand-desc">Lazer inclusivo para todos os jovens de São Paulo. Porque acessibilidade não é exceção — é o padrão.</p>
+    </div>
+    <div>
+      <div class="footer-col-title">Navegação</div>
+      <ul class="footer-links" role="list">
+        <li><a href="#busca">Busca IA</a></li>
+        <li><a href="#locais">Locais</a></li>
+        <li><a href="#acessibilidade">Acessibilidade</a></li>
+        <li><a href="#sobre">Sobre</a></li>
+      </ul>
+    </div>
+    <div>
+      <div class="footer-col-title">Acessibilidade</div>
+      <ul class="footer-links" role="list">
+        <li><a href="#">Rampa de Acesso</a></li>
+        <li><a href="#">Banheiros Adaptados</a></li>
+        <li><a href="#">Audiodescrição</a></li>
+        <li><a href="#">Intérprete Libras</a></li>
+        <li><a href="#">Neurodiverso</a></li>
+      </ul>
+    </div>
+    <div>
+      <div class="footer-col-title">Links úteis</div>
+      <ul class="footer-links" role="list">
+        <li><a href="https://www.prefeitura.sp.gov.br/cidade/secretarias/pessoa_com_deficiencia/" target="_blank" rel="noopener">Prefeitura SP</a></li>
+        <li><a href="https://www.sescsp.org.br/" target="_blank" rel="noopener">SESC SP</a></li>
+        <li><a href="https://masp.org.br/" target="_blank" rel="noopener">MASP</a></li>
+        <li><a href="https://pinacoteca.org.br/" target="_blank" rel="noopener">Pinacoteca</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <div class="footer-copy">© 2025 SampaAcessível Jovem · Feito com ♿ e ❤️ em São Paulo</div>
+    <div class="footer-badges">
+      <div class="footer-badge yellow">WCAG 2.1 AA</div>
+      <div class="footer-badge">Mobile-first</div>
+      <div class="footer-badge">Open Source</div>
+    </div>
+  </div>
+</footer>
+
+<!-- MODAL -->
+<div class="modal-overlay" id="modalOverlay" role="dialog" aria-modal="true" aria-labelledby="modalName" onclick="closeModal(event)">
+  <div class="modal" id="modal">
+    <div class="modal-hero">
+      <img id="modalImg" src="" alt="" />
+      <div class="modal-hero-overlay"></div>
+      <button class="modal-close" onclick="closeModalDirect()" aria-label="Fechar detalhes do local">✕</button>
+      <div class="modal-acc-bar" id="modalAccBar"></div>
+    </div>
+    <div class="modal-body">
+      <div class="modal-cat" id="modalCat"></div>
+      <h2 class="modal-name" id="modalName"></h2>
+      <div class="modal-rating">
+        <div class="modal-stars" id="modalStars" aria-hidden="true">★★★★★</div>
+        <div class="modal-rating-val" id="modalRatingVal"></div>
+        <div class="modal-open-badge" id="modalOpenBadge"></div>
+      </div>
+      <p class="modal-desc" id="modalDesc"></p>
+      <div class="modal-grid" id="modalInfoGrid"></div>
+      <div class="modal-acc-title">Recursos de acessibilidade disponíveis</div>
+      <div class="modal-acc-grid" id="modalAccGrid"></div>
+      <div class="modal-cta">
+        <button class="modal-cta-primary" id="modalMapsBtn">Abrir no Google Maps 🗺️</button>
+        <button class="modal-cta-sec" onclick="closeModalDirect()">Fechar</button>
+      </div>
+    </div>
+  </div>
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
